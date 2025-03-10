@@ -10,7 +10,7 @@
 <table style="width:100%;border-style= hidden">
   <tbody>
     <tr>
-      <td style="width:33%"><a href="https://www.ypsofacto.com/"><img style="width:80%" src="./images/profile.png" alt="Ypso-Facto: chemical and bio processes secured and optimised"></a></td>
+      <td><a href="https://www.ypsofacto.com/"><img style="width:600px" src="./images/profile.png" alt="Ypso-Facto: chemical and bio processes secured and optimised"></a></td>
       <td>Hi, I am David, Engineer, PhD, developer. I am a chemical engineer at heart and this is during my studies that I learned programming. In Fortran none the less. Since then, I got multiple life - software developer for a scientific computation software, lead dev., architect. Now I am back to my roots and supervise the R&D activities at Ypso-Facto. That still involves a LOT of coding, but with less interfaces and more equations!</td>
     </tr>
   </tbody>
