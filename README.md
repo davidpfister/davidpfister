@@ -1,5 +1,20 @@
+<head>
+  <link rel="stylesheet" href="//github.com/davidpfister/davidpfister/blob/master/css/site.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@mdi/font@6.9.96/css/materialdesignicons.min.css">
+</head>
+
+
+
 <div align="center">
-    <img src="./css/header.svg">
+<table style="width:100%;border-style= hidden">
+  <tbody>
+    <tr>
+      <td><a href="https://www.ypsofacto.com/"><img style="width:600px" src="./images/profile.png" alt="Ypso-Facto: chemical and bio processes secured and optimised"></a></td>
+      <td>Hi, I am David, Engineer, PhD, developer. I am a chemical engineer at heart and this is during my studies that I learned programming. In Fortran none the less. Since then, I got multiple life - software developer for a scientific computation software, lead dev., architect. Now I am back to my roots and supervise the R&D activities at Ypso-Facto. That still involves a LOT of coding, but with less interfaces and more equations!</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 
 <br/>
