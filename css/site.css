@@ -21,7 +21,7 @@ for details on configuring this project to bundle and minify static web assets. 
 }
 
 html {
-    font-family: "Segoe UI";
+    font-family: "Segoe UI";  
   }
 
 .content.active {
