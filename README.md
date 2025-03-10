@@ -1,7 +1,7 @@
 <head>
-  <link rel="stylesheet" href="//github.com/davidpfister/davidpfister/blob/master/css/site.css" />
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@mdi/font@6.9.96/css/materialdesignicons.min.css">
+  <link rel="stylesheet" href="https://github.com/davidpfister/davidpfister/blob/master/css/site.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@6.9.96/css/materialdesignicons.min.css">
 </head>
 
 
@@ -23,13 +23,13 @@
 <h2 align="center">Languages, Frameworks & Tools</h2>
 <br>
 <p align="center" background-color="white">
-  <code><img style="background-color:white;" title="Fortran" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/fortran.svg"></code>
-  <code><img style="background-color:white;" title="C#" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/csharp.svg"></code>
-  <code><img style="background-color:white;" title="VB" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/dotnet.svg"></code>
-  <code><img style="background-color:white;" title="Javascript" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/javascript.svg"></code>
-  <code><img style="background-color:white;" title="SQL" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/sqlite.svg"></code>
-  <code><img style="background-color:white;" title="Powershell" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/powershell.svg"></code>
-  <code><img style="background-color:white;" title="Blazor" height="25" src="//cdn.jsdelivr.net/npm/simple-icons/icons/blazor.svg"></code>
+  <code><img style="background-color:white;" title="Fortran" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/fortran.svg"></code>
+  <code><img style="background-color:white;" title="C#" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/csharp.svg"></code>
+  <code><img style="background-color:white;" title="VB" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/dotnet.svg"></code>
+  <code><img style="background-color:white;" title="Javascript" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/javascript.svg"></code>
+  <code><img style="background-color:white;" title="SQL" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/sqlite.svg"></code>
+  <code><img style="background-color:white;" title="Powershell" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/powershell.svg"></code>
+  <code><img style="background-color:white;" title="Blazor" height="25" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/blazor.svg"></code>
 </p>
 <hr>
 
