@@ -3,7 +3,7 @@
   <tbody>
     <tr>
       <td><a href="https://www.ypsofacto.com/"><img width="600px" src="./images/profile.png" alt="Ypso-Facto: chemical and bio processes secured and optimized"></a></td>
-      <td>Hi, I am David, Engineer, PhD, developer. I am a chemical engineer at heart and this is during my studies that I learned programming. In Fortran none the less. Since then, I got multiple life - software developer for a scientific computation software, lead dev., architect. Now I am back to my roots and supervise the R&D activities at Ypso-Facto. That still involves a LOT of coding, but with less interfaces and more equations!</td>
+      <td>Hi, I am David, Engineer, PhD, Developer. I am a chemical engineer at heart and this is during my studies that I learned programming. In Fortran none the less. Since then, I got multiple jobs - software developer for a scientific computation software, lead dev., architect. Now I am back to my roots and supervise the R&D activities at Ypso-Facto. That still involves a LOT of coding, but with less interfaces and more equations!</td>
     </tr>
   </tbody>
 </table>
@@ -27,14 +27,17 @@
 
 <h2 align="center">Repositories</h2>
 
-### PolyPhony
-<a class="description" href="https://github.com/davidpfister/PolyPhony">Simplify your experience with C# interactive</a>
-### Replay
-<a class="description" href="https://github.com/davidpfister/Replay">WPF REPL editor for C# interactive</a>
-### Mercury
-<a class="description" href="https://github.com/davidpfister/Mercury">Run your simulation exe in the cloud</a>
-### AlDeBaran
-<a class="description" href="https://github.com/davidpfister/Build.Engine">FAST for Fortran AST. Swiss knife for building 
+## benchmark.f
+<a class="description" href="https://github.com/davidpfister/benchmark.f">A KISS library for benchmarking Fortran functions and subroutines with precision</a>
+
+## subprocess.f
+<a class="description" href="https://github.com/davidpfister/subprocess.f">An experimental library for spawning a child process in Fortran</a>
+
+## evaluate.f
+<a class="description" href="https://github.com/davidpfister/evaluate.f">A fast equation parser in Fortran</a>
+
+## fortiche
+<a class="description" href="https://github.com/davidpfister/fortiche">Fortran interfaces, classes and header extensions. 
 
 <img title="contributions" src="./images/github-user-contribution.svg">
 
