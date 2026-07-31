@@ -1,0 +1,67 @@
+# Global settings
+settings_locale = "fr"
+settings_date_locale = "fr_FR"
+settings_date_format = "%d %B %Y"
+
+# Simple language resources
+empty_page_title = "Titre vide"
+empty_page_description = "Description vide"
+read_more = "Lire la suite"
+previous_posts = "Articles précédents"
+next_posts = "Articles suivants"
+reading_time = "temps de lecture"
+aria_to_homepage = "Aller à la page d’accueil"
+aria_menu = "Menu"
+aria_toggle_theme = "Basculer entre le mode clair et le mode sombre"
+aria_search = "Rechercher"
+atom_feed_title = "Flux Atom"
+switch_light = "Passer au mode clair. Ce choix sera conservé pour cette session."
+switch_dark = "Passer au mode sombre. Ce choix sera conservé pour cette session."
+with_tag = "avec le tag"
+with_series = "dans la série"
+not_found_header = "La page que vous recherchez est introuvable."
+not_found_text = "Oups ! Cette page semble s'être perdue dans les méandres d'Internet. Elle est peut-être partie en vacances ? Vérifiez l'URL ou contactez-moi, et je ferai de mon mieux pour la retrouver… ou au moins pour lancer une équipe de recherche."
+search_title = "Recherche"
+search_placeholder = "Rechercher des articles..."
+search_input_label = "Rechercher des articles"
+search_clear_label = "Effacer la recherche"
+search_pagination_label = "Pages des résultats de recherche"
+search_page_label = "Page"
+series_nav_title = "Série"
+clipboard_copy = "Copier dans le presse-papiers"
+clipboard_copied = "Copié dans le presse-papiers"
+clipboard_error = "Erreur lors de la copie dans le presse-papiers"
+search_no_results = "Aucun résultat trouvé"
+search_index_disabled = "L'index de recherche est désactivé. Définissez build_search_index = true dans zola.toml."
+search_error = "Impossible de charger l'index de recherche."
+search_loading = "Chargement de l'index de recherche..."
+comments_consent_label = "J'accepte de charger les commentaires et de stocker des données sur cet appareil."
+comments_consent_no_js = "Les commentaires nécessitent JavaScript pour être chargés."
+audio_loading = "Chargement..."
+audio_no_element = "Votre navigateur ne prend pas en charge l'élément audio."
+toc_title = "Table des matières"
+
+# Phrases with singular/plural variants
+search_results_one = "{count} résultat trouvé"
+search_results_other = "{count} résultats trouvés"
+
+# Nouns with singular and plural
+[words]
+one = "mot"
+other = "mots"
+
+[minutes]
+one = "minute"
+other = "minutes"
+
+[posts]
+one = "article"
+other = "articles"
+
+[tags]
+one = "tag"
+other = "tags"
+
+[series]
+one = "série"
+other = "séries"
