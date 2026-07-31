@@ -3,7 +3,7 @@
   <tbody>
     <tr>
       <td><a href="https://www.ypsofacto.com/"><img width="600px" src="./images/profile.png" alt="Ypso-Facto: chemical and bio processes secured and optimized"></a></td>
-      <td>Hi, I'm David-engineer, PhD, and software developer.
+      <td>Hi, I'm David: family man, engineer, PhD, and software developer.
 
 I'm a chemical engineer at heart, and it was during my studies that I discovered programming; using Fortran, no less. What started as a tool for solving engineering problems quickly became a passion of its own.
 
