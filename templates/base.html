@@ -13,6 +13,15 @@
   {% set term_value = term | default(value=false) %}
 
   <meta charset="UTF-8">
+  {# Runs before the first paint, so dark mode does not flash light. Keep the key in sync with logic.js. #}
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = sessionStorage.getItem("zolarwind"); } catch (e) {}
+      if (!theme) theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
   <meta http-equiv="x-ua-compatible" content="ie=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="generator" content="{{ config.extra.generator | default(value='Zola') }}">
@@ -32,15 +41,39 @@
   {% if canonical_url %}
     <link rel="canonical" href="{{ canonical_url }}" />
   {% endif %}
+
+  {# Link previews #}
+  {% set og_image_path = "/img/default-banner.webp" %}
+  {% if page_value and page_value.extra.image %}
+    {% set custom_og_path = page_value.colocated_path ~ page_value.extra.image %}
+    {% set custom_meta = get_image_metadata(path=custom_og_path, allow_missing=true) %}
+    {% if custom_meta %}
+      {% set og_image_path = custom_og_path %}
+    {% endif %}
+  {% endif %}
+  {% set og_image = resize_image(path=og_image_path, width=1200, height=630, op="fill", format="jpg") %}
+  {% set og_title = head::page_title(config=config, res=res, page=page_value, section=section_value, taxonomy=taxonomy_value, term=term_value) | regex_replace(pattern=`\s+`, rep=" ") | trim %}
+  <meta property="og:site_name" content="{{ config.extra.title }}">
+  <meta property="og:type" content="{% if page_value and page_value.date %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{% if page_value and page_value.title %}{{ page_value.title }}{% else %}{{ og_title }}{% endif %}">
+  {% if description %}
+    <meta property="og:description" content="{{ description }}">
+  {% endif %}
+  {% if canonical_url %}
+    <meta property="og:url" content="{{ canonical_url }}">
+  {% endif %}
+  <meta property="og:image" content="{{ og_image.url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="{{ get_url(path='/css/generated.css') }}">
   {% block head_extra %}{% endblock head_extra %}
   {% if config.extra.favicon_svg %}
     <link rel="icon" href="{{ get_url(path=config.extra.favicon_svg) }}" />
   {% endif %}
 
-  {% if config.generate_feeds %}
-    <link rel="alternate" type="application/atom+xml" title="{{ res.atom_feed_title }}" href="{{ get_url(path='/atom.xml') }}" />
-  {% endif %}
+  <link rel="alternate" type="application/atom+xml" title="{{ res.atom_feed_title }}" href="{{ get_url(path='/blog/atom.xml') }}" />
 
   <script defer src="{{ get_url(path='/js/zolarwind/logic.js') }}" integrity="sha384-{{ get_hash(path='/js/zolarwind/logic.js') }}"></script>
   {% if page is defined and page.extra and page.extra.math %}

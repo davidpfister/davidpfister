@@ -46,7 +46,7 @@ authors = ["David Pfister"]
   *D. Pfister, L. David, M. Holzer, R.-M. Nicoud*  
   **Journal of Chromatography A**, 1494, 27–39 (2017).
 
-- **[Reactive Separation Processes for the Production of PEGylated Proteins](https://doi.org/10.1016/j.cocis.2017.08.004)**  
+- **[Reactive Separation Processes for the Production of PEGylated Proteins](https://doi.org/10.1016/j.cocis.2017.09.003)**  
   *Nicole Ulmer, David Pfister, Massimo Morbidelli*  
   **Current Opinion in Colloid & Interface Science**, 31, 86–91 (2017).
 
@@ -64,43 +64,43 @@ authors = ["David Pfister"]
   *Oliver Ingold, David Pfister, Massimo Morbidelli*  
   **Reaction Chemistry & Engineering**, 1(2), 218–228 (2016).
 
-- **[Kinetics of Monoclonal Antibody Aggregation from Dilute toward Concentrated Conditions](https://doi.org/10.1021/acs.jpcb.5b12295)**  
+- **[Kinetics of Monoclonal Antibody Aggregation from Dilute toward Concentrated Conditions](https://doi.org/10.1021/acs.jpcb.5b11791)**  
   *Lucrèce Nicoud, Jakub Jagielski, David Pfister, Stefano Lazzari, Jan Massant, Marco Lattuada, Massimo Morbidelli*  
   **The Journal of Physical Chemistry B**, 120(13), 3267–3280 (2016).
 
-- **[Modeling the Kinetics of Protein Conjugation Reactions](https://doi.org/10.1002/cite.201600076)**  
+- **[Modeling the Kinetics of Protein Conjugation Reactions](https://doi.org/10.1002/cite.201600046)**  
   *David Pfister, Nicole Ulmer, Antoine Klaue, Oliver Ingold, Massimo Morbidelli*  
   **Chemie Ingenieur Technik**, 88(11), 1598–1608 (2016).
 
-- **[A Continuum Theory for Multicomponent Chromatography Modeling](https://doi.org/10.1016/j.chroma.2016.03.067)**  
+- **[A Continuum Theory for Multicomponent Chromatography Modeling](https://doi.org/10.1016/j.chroma.2016.03.048)**  
   *David Pfister, Massimo Morbidelli, Roger-Marc Nicoud*  
   **Journal of Chromatography A**, 1446, 50–58 (2016).
 
 ### 2015
 
-- **[Linear Isotherm Determination from Linear Gradient Elution Experiments](https://doi.org/10.1016/j.chroma.2014.11.059)**  
+- **[Linear Isotherm Determination from Linear Gradient Elution Experiments](https://doi.org/10.1016/j.chroma.2014.11.067)**  
   *David Pfister, Fabian Steinebach, Massimo Morbidelli*  
   **Journal of Chromatography A**, 1375, 33–41 (2015).
 
-- **[Mass Transfer Coefficients Determination from Linear Gradient Elution Experiments](https://doi.org/10.1016/j.chroma.2014.11.060)**  
+- **[Mass Transfer Coefficients Determination from Linear Gradient Elution Experiments](https://doi.org/10.1016/j.chroma.2014.11.068)**  
   *David Pfister, Massimo Morbidelli*  
   **Journal of Chromatography A**, 1375, 42–48 (2015).
 
-- **[Kinetic Modeling of Protein PEGylation](https://doi.org/10.1016/j.ces.2015.07.026)**  
+- **[Kinetic Modeling of Protein PEGylation](https://doi.org/10.1016/j.ces.2015.07.031)**  
   *David Pfister, Eric Bourgeaux, Massimo Morbidelli*  
   **Chemical Engineering Science**, 137, 816–827 (2015).
 
-- **[Synthesis and Ring-Opening Polymerization of Cyclic Butylene 2,5-Furandicarboxylate](https://doi.org/10.1002/macp.201500248)**  
+- **[Synthesis and Ring-Opening Polymerization of Cyclic Butylene 2,5-Furandicarboxylate](https://doi.org/10.1002/macp.201500297)**  
   *David Pfister, Giuseppe Storti, Francesca Tancini, Liborio I. Costa, Massimo Morbidelli*  
   **Macromolecular Chemistry and Physics**, 216(21), 2141–2146 (2015).
 
 ### 2014
 
-- **[Process for Protein PEGylation](https://doi.org/10.1016/j.jconrel.2014.03.003)**  
+- **[Process for Protein PEGylation](https://doi.org/10.1016/j.jconrel.2014.02.002)**  
   *David Pfister, Massimo Morbidelli*  
   **Journal of Controlled Release**, 180, 134–149 (2014).
 
-- **[Modeling of Acrylamide/N,N′-Methylenebisacrylamide Solution Copolymerization](https://doi.org/10.1021/ie5003194)**  
+- **[Modeling of Acrylamide/N,N′-Methylenebisacrylamide Solution Copolymerization](https://doi.org/10.1021/ie403544d)**  
   *Stefano Lazzari, David Pfister, Vincent Diederich, Anita Kern, Giuseppe Storti*  
   **Industrial & Engineering Chemistry Research**, 53(22), 9035–9048 (2014).
 

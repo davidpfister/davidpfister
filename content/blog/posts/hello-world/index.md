@@ -1,7 +1,7 @@
 +++
 date = 2026-07-31
 title = "Hello world!"
-description = "This blog is where I'll write about the things I find interesting: software engineering, scientific computing, chemical engineering, numerical methods, and other scientific stuffs."
+description = "This blog is where I'll write about the things I find interesting: software engineering, scientific computing, chemical engineering, numerical methods, and other scientific stuff."
 authors = ["David Pfister"]
 draft = false
 [taxonomies]
@@ -10,8 +10,6 @@ tags = ["about"]
 math = false
 image = "sincerely-media-1EaAfoo37cM-unsplash.jpg"
 +++
-
-# Hello, World!
 
 Welcome!
 

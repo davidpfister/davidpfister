@@ -10,18 +10,24 @@
 {% set banner_path = "/img/default-banner.webp" %}
 {% set banner_image = page.extra | get(key="image", default="") %}
 {% if banner_image | length > 0 %}
-  {% set banner_path = page.path ~ banner_image %}
+  {# Keep the default banner if the image file is missing #}
+  {% set custom_path = page.colocated_path ~ banner_image %}
+  {% set custom_meta = get_image_metadata(path=custom_path, allow_missing=true) %}
+  {% if custom_meta %}
+    {% set banner_path = custom_path %}
+  {% endif %}
 {% endif %}
+{% set banner = resize_image(path=banner_path, width=1600, height=1600, op="fit", format="webp", quality=80) %}
 
   <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8">
     <article
-      class="prose" style="margin-left: 20%;margin-right: 20%;"
+      class="prose max-w-3xl mx-auto"
       data-clipboard-copy="{{ res.clipboard_copy }}"
       data-clipboard-copied="{{ res.clipboard_copied }}"
       data-clipboard-error="{{ res.clipboard_error }}"
     >
       <div class="h-48 rounded-md shadow-md">
-        <img class="block h-48 w-full object-cover" src="{{ get_url(path=banner_path) }}" alt="{{ page.title | default(value=res.empty_page_title) | striptags }}" fetchpriority="high" loading="eager">
+        <img class="block h-48 w-full object-cover" src="{{ banner.url }}" alt="{{ page.title | default(value=res.empty_page_title) | striptags }}" fetchpriority="high" loading="eager">
       </div>
       <h1 class="text-lg md:text-xl lg:text-2xl">{{ page.title | default(value=res.empty_page_title) | striptags }}</h1>
       <div>

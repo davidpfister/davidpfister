@@ -19,4 +19,8 @@ target/
 *.iml
 
 public/*
+static/processed_images/
 */**/*.draft
+
+# Drafts live in the private blog-drafts repository, cloned here
+/content/blog/drafts/

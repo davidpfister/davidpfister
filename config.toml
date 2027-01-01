@@ -1,5 +1,8 @@
 # The URL the site will be built for
-base_url = "https://example.org"
+base_url = "https://davidpfister.github.io/davidpfister"
+
+# The site title, used by the feeds
+title = "David's blog"
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = false
@@ -13,13 +16,17 @@ default_language = "en"
 # When set to "true", a search index is built from the pages and section content for `default_language`
 build_search_index = true
 
-# When set to "true", a feed is automatically generated
+# The private drafts repository cloned in content/blog/drafts has a README, which is not a page
+ignored_content = ["**/README.md"]
+
+# The site-wide feed would also contain the About, Terms and Search pages.
+# The blog feed is enabled in content/blog/_index.md instead.
 generate_feeds = false
 
 # The taxonomies to use for the site
 taxonomies = [
     { name = "tags", paginate_by = 6, feed = true},
-    { name = "series", paginate_by = 6, feed = false},
+    { name = "series", feed = false},
 ]
 
 [markdown.highlighting]
@@ -53,7 +60,7 @@ favicon_svg = "/img/profile.png"
 copyright = "© 2025-{year} davidpfister"
 
 # The description shown on banner
-site_description = "Some thoughts about programming, engineering and other scientific stuffs."
+site_description = "Some thoughts about programming, engineering and other scientific stuff."
 
 # The quote shown on the banner
 quote = { text = "Nobody likes to be left with a mystery: It's so...unfinished.", author = "T.S. Eliot" }
@@ -70,6 +77,7 @@ footer_pages = [
     { title = "Series", url = "/series/"},
     { title = "Tags", url = "/tags/"},
     { title = "Terms", url = "/pages/terms/"},
+    { title = "RSS", url = "/blog/atom.xml"},
 ]
 
 # Social links

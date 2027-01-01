@@ -1,13 +1,19 @@
 {% set banner_path = "/img/default-banner.webp" %}
 {% set banner_image = page.extra | get(key="image", default="") %}
 {% if banner_image | length > 0 %}
-  {% set banner_path = page.path ~ banner_image %}
+  {# Keep the default banner if the image file is missing #}
+  {% set custom_path = page.colocated_path ~ banner_image %}
+  {% set custom_meta = get_image_metadata(path=custom_path, allow_missing=true) %}
+  {% if custom_meta %}
+    {% set banner_path = custom_path %}
+  {% endif %}
 {% endif %}
+{% set banner = resize_image(path=banner_path, width=900, height=900, op="fit", format="webp", quality=80) %}
 
 <div class="flex flex-col rounded-md shadow-md overflow-hidden shadow-neutral-800 bg-neutral-900 border-neutral-900 border-1">
   <div class="flex-shrink-0">
     <a href="{{ page.permalink }}" aria-label="{{ page.title | default(value=res.empty_page_title) }}">
-      <img class="block h-48 w-full object-cover" src="{{ get_url(path=banner_path) }}" alt="{{ page.title | default(value=res.empty_page_title) }}"
+      <img class="block h-48 w-full object-cover" src="{{ banner.url }}" alt="{{ page.title | default(value=res.empty_page_title) }}"
         {% if loop.first %}fetchpriority="high" loading="eager"{% else %}loading="lazy"{% endif %}
       />
     </a>

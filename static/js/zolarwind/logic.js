@@ -117,12 +117,14 @@ window.addEventListener("DOMContentLoaded", () => {
       toggleTheme(suns, moons, lightTheme);
     }
 
-    suns.forEach((sun) => sun.addEventListener("click", () => {
-      toggleTheme(suns, moons, lightTheme, true);
-    }));
-
-    moons.forEach((moon) => moon.addEventListener("click", () => {
-      toggleTheme(moons, suns, darkTheme, true);
+    // Listen on the buttons, not the icons, so that keyboard activation works too
+    const buttons = new Set([...suns, ...moons].map((icon) => icon.closest("button")).filter(Boolean));
+    buttons.forEach((button) => button.addEventListener("click", () => {
+      if (htmlElement.getAttribute("data-theme") === darkTheme) {
+        toggleTheme(suns, moons, lightTheme, true);
+      } else {
+        toggleTheme(moons, suns, darkTheme, true);
+      }
     }));
   }
 });

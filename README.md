@@ -31,7 +31,7 @@ The job still involves plenty of coding, but these days there are fewer user int
 <a class="description" href="https://github.com/davidpfister/evaluate.f">A fast equation parser in Fortran</a>
 
 ## fortiche
-<a class="description" href="https://github.com/davidpfister/fortiche">Fortran interfaces, classes and header extensions. 
+<a class="description" href="https://github.com/davidpfister/fortiche">Fortran interfaces, classes and header extensions.</a>
 
 <h4 align="center">
   <a href="https://github.com/davidpfister?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
