@@ -16,18 +16,18 @@
     --color-neutral-900: oklch(0.975 0.0015 255);
     --color-neutral-950: oklch(0.992 0.001 255);
 
-    /* Premium Violet */
-    --color-primary-50:  oklch(0.30 0.110 300);
-    --color-primary-100: oklch(0.37 0.145 298);
-    --color-primary-200: oklch(0.45 0.180 296);
-    --color-primary-300: oklch(0.54 0.215 294);
-    --color-primary-400: oklch(0.62 0.235 292);
-    --color-primary-500: oklch(0.70 0.225 290);
-    --color-primary-600: oklch(0.78 0.195 288);
-    --color-primary-700: oklch(0.86 0.140 286);
-    --color-primary-800: oklch(0.92 0.080 284);
-    --color-primary-900: oklch(0.965 0.040 282);
-    --color-primary-950: oklch(0.985 0.018 282);
+    /* Blue */
+    --color-primary-50:  oklch(0.28 0.090 266);
+    --color-primary-100: oklch(0.37 0.140 265);
+    --color-primary-200: oklch(0.42 0.175 264);
+    --color-primary-300: oklch(0.49 0.205 263);
+    --color-primary-400: oklch(0.54 0.210 261);
+    --color-primary-500: oklch(0.62 0.185 259);
+    --color-primary-600: oklch(0.71 0.145 256);
+    --color-primary-700: oklch(0.82 0.090 254);
+    --color-primary-800: oklch(0.93 0.035 255);
+    --color-primary-900: oklch(0.965 0.016 255);
+    --color-primary-950: oklch(0.985 0.008 255);
 
     /* Emerald */
     --color-ok-50:  oklch(0.30 0.08 155);
@@ -86,18 +86,18 @@
         --color-neutral-900: oklch(0.24 0.007 255);
         --color-neutral-950: oklch(0.18 0.006 255);
 
-        /* Premium Violet */
-        --color-primary-50:  oklch(0.985 0.018 282);
-        --color-primary-100: oklch(0.965 0.040 282);
-        --color-primary-200: oklch(0.92 0.080 284);
-        --color-primary-300: oklch(0.86 0.140 286);
-        --color-primary-400: oklch(0.78 0.195 288);
-        --color-primary-500: oklch(0.70 0.225 290);
-        --color-primary-600: oklch(0.62 0.235 292);
-        --color-primary-700: oklch(0.54 0.215 294);
-        --color-primary-800: oklch(0.45 0.180 296);
-        --color-primary-900: oklch(0.37 0.145 298);
-        --color-primary-950: oklch(0.30 0.110 300);
+        /* Blue */
+        --color-primary-50:  oklch(0.985 0.008 255);
+        --color-primary-100: oklch(0.95 0.025 255);
+        --color-primary-200: oklch(0.89 0.055 255);
+        --color-primary-300: oklch(0.82 0.090 254);
+        --color-primary-400: oklch(0.75 0.125 255);
+        --color-primary-500: oklch(0.64 0.175 259);
+        --color-primary-600: oklch(0.55 0.200 261);
+        --color-primary-700: oklch(0.45 0.170 263);
+        --color-primary-800: oklch(0.33 0.085 262);
+        --color-primary-900: oklch(0.27 0.060 262);
+        --color-primary-950: oklch(0.22 0.045 262);
 
         /* Emerald */
         --color-ok-50:  oklch(0.985 0.015 155);
@@ -144,6 +144,9 @@
     .badge {
         @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-sm font-medium leading-4;
     }
+    .badge a {
+        color: inherit;
+    }
     .badge-neutral {
         @apply bg-neutral-800 text-neutral-100;
     }
@@ -161,7 +164,7 @@
     }
 
     .prose {
-        @apply leading-normal;
+        @apply leading-7;
     }
     .prose > * + * {
         @apply mt-4;
@@ -173,13 +176,19 @@
         @apply font-bold;
     }
     .prose h1 {
-        @apply text-2xl font-bold mt-8;
+        @apply text-3xl sm:text-4xl font-bold tracking-tight leading-tight mt-8;
+    }
+    .prose h1.page-title {
+        @apply mt-0;
+    }
+    .prose h1.post-title {
+        @apply mt-3;
     }
     .prose h2 {
-        @apply text-xl font-bold mt-8;
+        @apply text-2xl font-bold tracking-tight mt-12;
     }
     .prose h3 {
-        @apply text-lg font-bold mt-8;
+        @apply text-xl font-semibold mt-8;
     }
     .prose h4 {
         @apply text-base font-bold mt-4;
@@ -188,7 +197,7 @@
         @apply mt-4;
     }
     .prose blockquote {
-        @apply border-l-4 border-neutral-500 pl-4 italic;
+        @apply border-l-4 border-primary-500 pl-4 italic text-neutral-300;
     }
     .prose blockquote.attention, .prose blockquote.hippo {
         @apply relative ml-20 mt-4;
@@ -218,20 +227,32 @@
     .prose h2 code,
     .prose h3 code,
     .prose h4 code {
-        @apply mx-0.5 px-1 py-0.5 font-mono bg-neutral-700 rounded shadow-sm ring-1 ring-neutral-100/25;
+        @apply mx-0.5 px-1 py-0.5 font-mono text-[0.9em] bg-neutral-800 rounded;
     }
     .prose pre.mermaid {
         @apply block my-4 font-mono text-sm overflow-x-auto;
     }
     .prose pre:not(.mermaid) {
-        @apply block my-4 p-4 rounded-md font-mono text-sm shadow-md overflow-x-auto;
+        @apply block my-6 p-4 rounded-xl border border-neutral-800 font-mono text-sm overflow-x-auto;
     }
     .prose ul {
         @apply pl-4 list-disc;
         @apply sm:pl-8;
     }
+    .prose ul, .prose ol {
+        @apply mt-4;
+    }
+    .prose li + li {
+        @apply mt-2;
+    }
+    .prose li ul, .prose li ol {
+        @apply mt-2;
+    }
+    .prose .tags-list li {
+        @apply mt-0;
+    }
     .prose .tags-list {
-        @apply pl-0 list-none;
+        @apply pl-0 mt-0 list-none;
     }
     .prose ol {
         @apply pl-4 list-decimal;
@@ -247,7 +268,7 @@
         @apply my-4;
     }
     .prose img {
-        @apply my-4 rounded-md;
+        @apply my-4 rounded-xl;
     }
     .prose img.image-shortcode {
         @apply my-0;
@@ -333,7 +354,7 @@
         @apply text-neutral-200 bg-neutral-950 antialiased;
     }
     h1 {
-        @apply text-2xl font-bold;
+        @apply text-3xl sm:text-4xl font-bold tracking-tight;
     }
     h2 {
         @apply text-xl font-bold;
@@ -350,6 +371,65 @@
 
     a:hover {
         @apply text-primary-300;
+    }
+    .prose p a, .prose li:not(.badge) a {
+        @apply underline decoration-1 underline-offset-4 decoration-primary-700;
+    }
+    .prose p a:hover, .prose li:not(.badge) a:hover {
+        @apply decoration-current;
+    }
+    a:focus-visible, button:focus-visible {
+        outline: 2px solid var(--color-primary-400);
+        outline-offset: 2px;
+    }
+    .site-name, .site-name:hover {
+        @apply text-lg font-bold tracking-tight text-neutral-50;
+    }
+    .nav-link {
+        @apply px-3 py-2 rounded-full text-sm font-medium text-neutral-300 transition-colors duration-200;
+    }
+    .nav-link:hover {
+        @apply text-neutral-50 bg-neutral-800;
+    }
+    .nav-link-active, .nav-link-active:hover {
+        @apply text-primary-300 bg-primary-800;
+    }
+    .footer-link {
+        @apply text-sm text-neutral-400;
+    }
+    .hero-title {
+        @apply text-4xl sm:text-5xl font-bold tracking-tight text-neutral-50;
+    }
+    .btn {
+        @apply inline-flex items-center px-5 py-2.5 rounded-full font-medium transition-colors duration-200;
+    }
+    .btn-primary, .btn-primary:hover {
+        @apply text-neutral-950;
+    }
+    .btn-primary {
+        @apply bg-primary-400;
+    }
+    .btn-primary:hover {
+        @apply bg-primary-300;
+    }
+    .btn-secondary, .btn-secondary:hover {
+        @apply text-neutral-100 border border-neutral-700;
+    }
+    .btn-secondary:hover {
+        @apply bg-neutral-800;
+    }
+    .card {
+        @apply relative flex flex-col rounded-2xl overflow-hidden bg-neutral-900 border border-neutral-800 transition duration-200;
+    }
+    .card-link, .card-link:hover {
+        @apply text-neutral-100;
+    }
+    .card-link::after {
+        content: "";
+        @apply absolute inset-0;
+    }
+    .card:hover {
+        @apply border-primary-600 shadow-lg -translate-y-0.5;
     }
 
     ::selection {
@@ -370,13 +450,22 @@ html {
     scroll-padding-top: 4rem;
 }
 
-main {
-    min-height: calc(100vh - 200px)
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-footer {
-    height: 120px
+main {
+    flex: 1;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+
 input[type="search"] {
     -webkit-appearance: none;
     appearance: none;

@@ -1,5 +1,5 @@
 +++
 title = "Archives"
-description = "Blog posts archives sorted by date"
+description = "All blog posts by David Pfister, sorted by date."
 template = "archive.html"
 +++

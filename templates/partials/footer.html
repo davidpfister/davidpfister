@@ -1,7 +1,7 @@
-<footer class="md-flex bottom-0 w-full z-10">
+<footer class="mt-16 w-full border-t border-neutral-800">
   <!-- Social Media Icons -->
   {% if config.extra.social_links %}
-    <ul class="mt-4 flex justify-center space-x-8">
+    <ul class="pt-8 flex justify-center space-x-8">
       {% for entry in config.extra.social_links %}
         {% if entry.enabled %}
           <li>
@@ -19,12 +19,16 @@
       {% endfor %}
     </ul>
   {% endif %}
-  <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 text-center">
+  <div class="max-w-5xl mx-auto py-4 px-4 sm:px-6 lg:px-8 text-center">
     {% if config.extra.footer_pages %}
       <p class="text-center text-base leading-6">
+        {# The series page only exists once a post belongs to a series #}
+        {% set series = get_taxonomy(kind="series", required=false) %}
         {% for entry in config.extra.footer_pages %}
+          {% if entry.url == "/series/" %}{% if not series or series.items | length == 0 %}{% continue %}{% endif %}{% endif %}
           {% if loop.index > 1 %} &middot; {% endif %}
-          <a href="{{ get_url(path=entry.url) }}">{{ entry.title }}</a>
+          {% set is_directory = entry.url is ending_with("/") %}
+          <a class="footer-link" href="{{ get_url(path=entry.url, trailing_slash=is_directory) }}">{{ entry.title }}</a>
         {% endfor %}
       </p>
     {% endif %}

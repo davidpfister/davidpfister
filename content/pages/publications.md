@@ -1,10 +1,12 @@
 +++
 date = 2026-07-31
 title = "Publications"
-description = "List of my own publications"
+description = "Books, journal articles, thesis and patents by David Pfister on chromatography, protein PEGylation, bioprocess modeling and oligonucleotides."
 template = "page.html"
 authors = ["David Pfister"]
 +++
+
+My published work on chromatography, protein conjugation, polymerization and oligonucleotides, much of it about modeling. Titles link to the publisher's page.
 
 ## Books
 

@@ -38,12 +38,26 @@
   </title>
   {% set current_url_value = current_url | default(value="") %}
   {% set canonical_url = head::canonical_url(page=page_value, section=section_value, taxonomy=taxonomy_value, term=term_value, current_url=current_url_value) | trim %}
+  {# Page 2 and later of a list are their own pages, not copies of page 1 #}
+  {% if paginator is defined and paginator.current_index > 1 %}
+    {% set canonical_url = paginator.base_url ~ paginator.current_index ~ "/" %}
+  {% endif %}
   {% if canonical_url %}
     <link rel="canonical" href="{{ canonical_url }}" />
   {% endif %}
 
+  {# Keep thin pages out of search results: tags, series, search and the 404 page #}
+  {% if taxonomy_value or page_value and page_value.extra.noindex or not page_value and not section_value %}
+    <meta name="robots" content="noindex, follow">
+  {% else %}
+    <meta name="robots" content="index, follow, max-image-preview:large">
+  {% endif %}
+  <meta name="author" content="{{ config.extra.author.name }}">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fcfcfd">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1114">
+
   {# Link previews #}
-  {% set og_image_path = "/img/default-banner.webp" %}
+  {% set og_image_path = "/img/og-default.png" %}
   {% if page_value and page_value.extra.image %}
     {% set custom_og_path = page_value.colocated_path ~ page_value.extra.image %}
     {% set custom_meta = get_image_metadata(path=custom_og_path, allow_missing=true) %}
@@ -54,13 +68,19 @@
   {% set og_image = resize_image(path=og_image_path, width=1200, height=630, op="fill", format="jpg") %}
   {% set og_title = head::page_title(config=config, res=res, page=page_value, section=section_value, taxonomy=taxonomy_value, term=term_value) | regex_replace(pattern=`\s+`, rep=" ") | trim %}
   <meta property="og:site_name" content="{{ config.extra.title }}">
-  <meta property="og:type" content="{% if page_value and page_value.date %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page_value and page_value.path is starting_with("/blog/") %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{% if page_value and page_value.title %}{{ page_value.title }}{% else %}{{ og_title }}{% endif %}">
   {% if description %}
     <meta property="og:description" content="{{ description }}">
   {% endif %}
   {% if canonical_url %}
     <meta property="og:url" content="{{ canonical_url }}">
+  {% endif %}
+  <meta property="og:locale" content="{{ date_locale }}">
+  {% if page_value and page_value.path is starting_with("/blog/") %}
+    <meta property="article:published_time" content="{{ page_value.date | date(format='%Y-%m-%d') }}">
+    {% if page_value.updated %}<meta property="article:modified_time" content="{{ page_value.updated | date(format='%Y-%m-%d') }}">{% endif %}
+    {% if page_value.taxonomies.tags %}{% for tag in page_value.taxonomies.tags %}<meta property="article:tag" content="{{ tag }}">{% endfor %}{% endif %}
   {% endif %}
   <meta property="og:image" content="{{ og_image.url }}">
   <meta property="og:image:width" content="1200">
@@ -71,6 +91,7 @@
   {% block head_extra %}{% endblock head_extra %}
   {% if config.extra.favicon_svg %}
     <link rel="icon" href="{{ get_url(path=config.extra.favicon_svg) }}" />
+    <link rel="apple-touch-icon" href="{{ get_url(path=config.extra.favicon_svg) }}" />
   {% endif %}
 
   <link rel="alternate" type="application/atom+xml" title="{{ res.atom_feed_title }}" href="{{ get_url(path='/blog/atom.xml') }}" />
@@ -88,6 +109,7 @@
   {% endif %}
 </head>
 <body>
+  <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:z-20 focus:m-2 focus:p-3 focus:bg-neutral-950">Skip to content</a>
   {% include "partials/header.html" %}
   <main id="content">
     {% block content %}{% endblock content %}

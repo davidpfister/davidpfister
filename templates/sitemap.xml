@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {#- Only list pages that should be indexed; keep in sync with the robots rule in base.html #}
     {%- for entry in entries %}
+    {%- if entry.permalink is containing("/page/") or entry.permalink is containing("/tags/") or entry.permalink is containing("/series/") and entry.permalink is not containing("/blog/") or entry.permalink is containing("/pages/search/") %}{% continue %}{% endif %}
     <url>
         <loc>{{ entry.permalink | escape_xml | safe }}</loc>
         {%- if entry.updated %}

@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 
 {%- block content %}
-    <section  class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
-        <h1>Archives</h1>
+    <section  class="max-w-5xl mx-auto pt-12 pb-4 px-4 sm:px-6 lg:px-8">
+        <h1>{{ section.title }}</h1>
       {%- set section_item = get_section(path="_index.md") %}
       {{- section_item.content | safe }}
         {%- for year, posts in section_item.pages | group_by(attribute="year") %}
@@ -10,7 +10,7 @@
                 <ul class="space-y-3">
                     {%- for post in posts %}
                     <li class="flex items-baseline gap-6 py-3">
-                        <time datetime="{{ post.date }}" class="opacity-60" style="margin-right: 8px;">{{ post.date | date(format="%F") }}</time>
+                        <time datetime="{{ post.date }}" class="opacity-60">{{ post.date | date(format="%F") }}</time>
                         <a href="{{ post.permalink | safe }}{%- if uglyurls %}index.html{%- endif %}" class="grow hover:underline">{{ post.title }}</a>
                     </li>
                     {%- endfor %}

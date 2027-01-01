@@ -1,0 +1,32 @@
+{# schema.org description of the site and its author; used on the home and About pages #}
+{% set author = config.extra.author %}
+{% set home = get_url(path="/", trailing_slash=true) %}
+{% set website_id = home ~ "#website" %}
+{% set person_id = home ~ "#person" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | json_encode | safe }},
+      "url": {{ home | json_encode | safe }},
+      "name": {{ config.extra.title | json_encode | safe }},
+      "description": {{ config.extra.site_description | json_encode | safe }},
+      "inLanguage": {{ config.default_language | json_encode | safe }},
+      "publisher": { "@id": {{ person_id | json_encode | safe }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | json_encode | safe }},
+      "name": {{ author.name | json_encode | safe }},
+      "url": {{ get_url(path=author.about_url, trailing_slash=true) | json_encode | safe }},
+      "image": {{ get_url(path=author.image) | json_encode | safe }},
+      "jobTitle": {{ author.job_title | json_encode | safe }},
+      "worksFor": { "@type": "Organization", "name": {{ author.employer.name | json_encode | safe }}, "url": {{ author.employer.url | json_encode | safe }} },
+      "knowsAbout": {{ author.knows_about | json_encode | safe }},
+      "sameAs": {{ author.same_as | json_encode | safe }}
+    }
+  ]
+}
+</script>

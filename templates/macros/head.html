@@ -21,7 +21,7 @@
 {% macro page_title(config, res, page=false, section=false, taxonomy=false, term=false) %}
   {% set title_separator = " | " %}
   {% if section and section.path == "/" %}
-    {{ config.extra.title }}
+    {{ config.extra.title }}{{ title_separator }}{{ config.extra.tagline }}
   {% elif page and page.title %}
     {{ page.title }}{{ title_separator }}{{ config.extra.title }}
   {% elif section and section.title %}

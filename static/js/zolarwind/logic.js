@@ -83,6 +83,8 @@ window.addEventListener("DOMContentLoaded", () => {
         element.classList.toggle("hidden");
       }
     });
+    const expanded = mobileButton.getAttribute("aria-expanded") === "true";
+    mobileButton.setAttribute("aria-expanded", String(!expanded));
   };
 
   const saveTheme = (theme) => {

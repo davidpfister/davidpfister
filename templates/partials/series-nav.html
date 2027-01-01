@@ -28,7 +28,7 @@
     {% else %}
       {% set pages = series_pages | sort(attribute="extra.series_order") %}
     {% endif %}
-    <div class="max-w-7xl mx-auto pt-8 pb-2 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto pt-8 pb-2 px-4 sm:px-6 lg:px-8">
       <div class="flex flex-wrap items-center gap-3">
         <h2 class="text-lg font-semibold text-neutral-100">{{ res.series_nav_title }}</h2>
         <span class="px-3 py-1 rounded-full bg-primary-300 text-neutral-950 text-sm font-medium">{{ series_name }}</span>

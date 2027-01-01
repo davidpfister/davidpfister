@@ -3,19 +3,22 @@
 
 {% block head_extra %}
   {% include "partials/highlight-css.html" %}
+  {% if page.path == config.extra.author.about_url %}
+    {% include "partials/ld-person.html" %}
+  {% endif %}
 {% endblock head_extra %}
 
 {% block content %}
-<div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8">
+<div class="max-w-5xl mx-auto pt-12 pb-4 px-4 sm:px-6 lg:px-8">
   <article
-    class="prose"
+    class="prose max-w-3xl mx-auto"
     data-clipboard-copy="{{ res.clipboard_copy }}"
     data-clipboard-copied="{{ res.clipboard_copied }}"
     data-clipboard-error="{{ res.clipboard_error }}"
   >
-    <h1 class="text-lg md:text-xl lg:text-2xl">{{ page.title | default(value=res.empty_page_title) }}</h1>
+    <h1 class="page-title">{{ page.title | default(value=res.empty_page_title) }}</h1>
     {{ toc::render_block(page=page, res=res) }}
-    <section class="grid grid-cols-[minmax(auto,65ch)_1fr] *:col-start-1">
+    <section>
       {{ page.content | safe }}
     </section>
   </article>
