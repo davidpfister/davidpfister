@@ -1,6 +1,8 @@
 {% extends "base.html" %}
 
 {% block head_extra %}
+  {# Proves ownership to Google Search Console; keep it, or the site loses its verified status #}
+  <meta name="google-site-verification" content="lcY1hYRsOAsNIrW07u1MwP0UTc2Lpf5mXT4qJTZPJpQ" />
   {% include "partials/ld-person.html" %}
 {% endblock head_extra %}
 
