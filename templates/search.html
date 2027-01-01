@@ -60,9 +60,9 @@
       </template>
     </div>
 
-    <script defer src="{{ get_url(path='/js/minisearch.min.js') }}" integrity="sha384-{{ get_hash(path='/js/minisearch.min.js') }}"></script>
-    <script defer src="{{ get_url(path='/search_index.' ~ config.default_language ~ '.js') }}" integrity="sha384-{{ get_hash(path='/search_index.' ~ config.default_language ~ '.js') }}"></script>
-    <script defer src="{{ get_url(path='/js/search.js') }}" integrity="sha384-{{ get_hash(path='/js/search.js') }}"></script>
+    <script defer src="{{ get_url(path='/js/minisearch.min.js', cachebust=true) }}" integrity="sha384-{{ get_hash(path='/js/minisearch.min.js') }}"></script>
+    <script defer src="{{ get_url(path='/search_index.' ~ config.default_language ~ '.js', cachebust=true) }}" integrity="sha384-{{ get_hash(path='/search_index.' ~ config.default_language ~ '.js') }}"></script>
+    <script defer src="{{ get_url(path='/js/search.js', cachebust=true) }}" integrity="sha384-{{ get_hash(path='/js/search.js') }}"></script>
   {% else %}
     <p class="mt-4 text-neutral-400">{{ res.search_index_disabled }}</p>
   {% endif %}
